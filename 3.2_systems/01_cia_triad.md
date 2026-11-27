@@ -72,7 +72,9 @@ Understand the **Confidentiality, Integrity and Availability (CIA)** principles 
 
 **Questions**
 - Why is system uptime important?
+- Answer: System uptime is important because it shows that a computer system is working properly and is available when people need it. It helps prevent downtime and makes sure users can access services without problems.
 - What happens if a system is unavailable?
+- Answer: If a system is unavailable, users cannot access files, application or services. This can cause delays, loss of work, disruption to businesses and frustration for users.
 
 ## Deliverables
 Include:
