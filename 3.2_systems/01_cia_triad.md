@@ -53,7 +53,9 @@ Understand the **Confidentiality, Integrity and Availability (CIA)** principles 
 
 ** Questions**
 - Did the hash change?
+- Answer: Yes the hash changed because the file was modified.
 - Why do security systems use hashing?
+- Answer: Security systems use hashing to check if data has been changed and to make sure files have not been tampered with.
 
 
 # Part 3 – Availability
