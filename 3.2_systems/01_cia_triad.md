@@ -29,9 +29,9 @@ Understand the **Confidentiality, Integrity and Availability (CIA)** principles 
 
 **Questions**
 - Who can read this file?
-Answer: Only the file owner can read and write the file.
+  Answer: Only the file owner can read and write the file.
 - How does file permission protect confidentiality?
-Answer: File permissions protect confidentially by restricting access to authorized users. This prevents unauthorized users from reading sensitive information. 
+  Answer: File permissions protect confidentially by restricting access to authorized users. This prevents unauthorized users from reading sensitive information. 
  
 ## Part 2 – Integrity
 
